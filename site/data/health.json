@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:31:24+00:00",
+  "updated": "2026-12-23T07:13:09+00:00",
   "sources": {
     "arXiv": 30,
     "TechCrunch Robotics": 20,
@@ -7,9 +7,11 @@
     "Google DeepMind": 9,
     "NVIDIA Blog": 3,
     "Hugging Face Blog": 2,
-    "量子位": 10,
-    "雷峰网": 2,
+    "量子位": 0,
+    "雷峰网": 6,
     "Hacker News": 14
   },
-  "dead": []
+  "dead": [
+    "量子位"
+  ]
 }
