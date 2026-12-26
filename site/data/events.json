@@ -1,5 +1,16 @@
 [
   {
+    "id": "fe8c5547b89b76bd",
+    "title": "Video Friday: Happy Robot Holidays 2026!",
+    "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+    "source": "IEEE Spectrum Robotics",
+    "date": "2026-12-25",
+    "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. ICRA 2027 : 24–28 May 2027, SEOUL…",
+    "tags": [],
+    "topics": [],
+    "kinds": []
+  },
+  {
     "id": "a615a85dab49964e",
     "title": "World Model Trains a Humanoid Robot on 1 GPU (SuperMimic Explained)",
     "url": "https://www.youtube.com/watch?v=PYSHcBntD84",
@@ -7,13 +18,31 @@
     "date": "2026-12-25",
     "summary": "",
     "hn": {
-      "points": 6,
+      "points": 7,
       "comments": 0,
       "discussion": "https://news.ycombinator.com/item?id=51044626"
     },
     "tags": [],
     "topics": [
       "世界模型",
+      "人形机器人"
+    ],
+    "kinds": []
+  },
+  {
+    "id": "3d47c2339fb414b9",
+    "title": "Humanoid Robots Take a Step Back from Legs",
+    "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+    "source": "Hacker News",
+    "date": "2026-12-25",
+    "summary": "",
+    "hn": {
+      "points": 6,
+      "comments": 0,
+      "discussion": "https://news.ycombinator.com/item?id=51047412"
+    },
+    "tags": [],
+    "topics": [
       "人形机器人"
     ],
     "kinds": []
@@ -532,20 +561,6 @@
     "topics": [],
     "kinds": [],
     "affiliations": []
-  },
-  {
-    "id": "3d47c2339fb414b9",
-    "title": "Humanoid Robots Take a Step Back From Legs",
-    "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-    "source": "IEEE Spectrum Robotics",
-    "date": "2026-12-24",
-    "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be dep…",
-    "tags": [],
-    "topics": [
-      "人形机器人",
-      "遥操作与数据采集"
-    ],
-    "kinds": []
   },
   {
     "id": "b3f59ddfd9f2a99b",
@@ -39030,494 +39045,6 @@
     "topics": [
       "人形机器人"
     ],
-    "kinds": []
-  },
-  {
-    "id": "33bfe51783128506",
-    "title": "独家 | 乐聚发布垂域具身模型：一倍工业提效，两项榜单第一",
-    "url": "https://www.leiphone.com/category/industrynews/s4P2kDrMcM1yfSYw.html",
-    "source": "雷峰网",
-    "date": "2026-08-27",
-    "summary": "如果说，基础模型是具身大脑的“大学”通识课；那么，垂域模型则是机器人在工业领域的“专业课”。 作者丨董子博 编辑丨林觉民 今天要做世界模型，所有人都知道要做预训练，来让具身大脑变得更聪明；也知道要做后训练，让机器人可以在专门的任务下得到锻炼、做得更好。 和不少公司聊过， AI 科技评论发现，谈到中训练（ Mid-train ）的公司却很少。 而实际上，在具身的实际落地中，却存在一些原有方案不易解决的问题：当预训练的 VLA 模型，没法在具体的场景中发挥全部智能；而后训练却有时间、成本的门槛；在训练技能的环节，也容易出现数采、训练和调试的重复工作 ——V…",
-    "tags": [],
-    "topics": [
-      "VLA与基础模型"
-    ],
-    "kinds": []
-  },
-  {
-    "id": "a44625d95af5099b",
-    "title": "一台工业具身机器人，从理想到现实要经过哪些坑？",
-    "url": "https://www.leiphone.com/category/industrynews/llcCxtySh11LJ3fo.html",
-    "source": "雷峰网",
-    "date": "2026-08-27",
-    "summary": "没有被客户“骂”过的公司，绝不会知道，从实验室到真实场景中间有多大的“鸿沟”。 作者丨 董子博 编辑丨 林觉民 刚刚过去的 WRC ，各家公司的展台只要涉及工业，躲不开的话题就是落地。 数百个机器人在展台上爬着楼梯、跳着舞蹈、打着拳击 …… 种种的展示，只是为了告诉市场：自家机器人究竟有多好的性能； 但在科大讯飞的展台上，一家叫聆动通用的公司虽不算起眼，两台机器人按部就班地分拣着快递包裹，受制于现场因素，动作算不上伶俐，但准确率、抗干扰做得都很不错。 聆动通用对 AI 科技评论表示，在实际的工作当中， LDB 正在逐渐逼近 80-90% 的工人人效，机…",
-    "tags": [],
-    "topics": [],
-    "kinds": []
-  },
-  {
-    "id": "d6e45f7fc0154126",
-    "title": "CLAP: Cross-Embodiment Video World Models are Zero-Shot Physical Simulators",
-    "url": "https://arxiv.org/abs/2608.27406v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "State-of-the-art action-conditioned video models are typically restricted to a single robot embodiment, preventing them from leveraging the vast corpus of heterogeneous video data that contains rich signals for learning generalizable physics. To bridge this gap, we introduce CLA…",
-    "tags": [],
-    "topics": [
-      "世界模型",
-      "仿真与Sim2Real"
-    ],
-    "kinds": [],
-    "affiliations": []
-  },
-  {
-    "id": "daeaa0bf2a562ff6",
-    "title": "FlashVLA: Streaming Action Decoding for Fast and Asynchronous VLA Inference",
-    "url": "https://arxiv.org/abs/2608.27384v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Vision-Language-Action (VLA) models are increasingly promising for robotic manipulation, yet their real-world deployment remains bottlenecked by high inference latency and unstable asynchronous execution. This challenge is particularly pronounced in flow-matching-based VLA model…",
-    "tags": [],
-    "topics": [
-      "VLA与基础模型",
-      "灵巧手与操作"
-    ],
-    "kinds": [],
-    "affiliations": [
-      "UCSD"
-    ]
-  },
-  {
-    "id": "0c7a67ca506a0339",
-    "title": "Embodied Scene Rearrangement Planning",
-    "url": "https://arxiv.org/abs/2608.27371v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "This paper introduces Embodied Scene Rearrangement Planning (ESRP), a novel task requiring embodied agents to rearrange furniture in 3D scenes to match a target configuration using only egocentric observations and a top-down target layout. Unlike prior rearrangement tasks, ESRP…",
-    "tags": [],
-    "topics": [],
-    "kinds": [],
-    "affiliations": []
-  },
-  {
-    "id": "08ad0173d4a5dd8f",
-    "title": "Tensegrity Continuum Robots Enable Task-Adaptive Morphologies for Cooperative Behaviors",
-    "url": "https://arxiv.org/abs/2608.27221v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Robots that can change their morphologies and behaviors for different tasks and environments hold great promise for adaptable, multifunctional systems. Modular reconfigurable robots (MRRs) can achieve such functionalities by docking and rearranging individual units, but most rel…",
-    "tags": [],
-    "topics": [],
-    "kinds": [],
-    "affiliations": []
-  },
-  {
-    "id": "159e49e5162f6f7e",
-    "title": "Task-space model-based control of pneumatic soft actuators",
-    "url": "https://arxiv.org/abs/2608.27186v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Soft actuators enable dexterous and compliant interaction, but closed-loop task-space control remains challenging due to strong nonlinearities, distributed deformation, and uncertainty in their dynamics. This paper presents a real-time dynamic-model-based task-space feedback and…",
-    "tags": [],
-    "topics": [
-      "世界模型",
-      "灵巧手与操作"
-    ],
-    "kinds": [],
-    "affiliations": [
-      "Vanderbilt"
-    ]
-  },
-  {
-    "id": "094ad3b222d17daa",
-    "title": "Active sensing to characterize the heterogeneity of plant stress",
-    "url": "https://arxiv.org/abs/2608.27088v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "While most phenotyping platforms rely primarily on image-based measurements, advanced plant characterization requires the integration of active physiological sensing modali- ties such as chlorophyll fluorescence. We present an autonomous robotic platform designed to perform targ…",
-    "tags": [],
-    "topics": [
-      "感知与传感"
-    ],
-    "kinds": [],
-    "affiliations": []
-  },
-  {
-    "id": "24dda5d7f8022406",
-    "title": "GRAFT: Grounded and Efficient Online Reinforcement Adaptation for Fine-Grained Robot Manipulation",
-    "url": "https://arxiv.org/abs/2608.27079v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Pretrained vision-language-action (VLA) policies provide strong priors for robot manipulation, yet adapting them online to fine-grained biomedical tasks remains challenging. Task success often hinges on subtle, view-dependent visual cues, while task-level rewards provide little…",
-    "tags": [],
-    "topics": [
-      "VLA与基础模型",
-      "灵巧手与操作"
-    ],
-    "kinds": [
-      "医疗应用"
-    ],
-    "affiliations": []
-  },
-  {
-    "id": "3b070fd69e72a5ba",
-    "title": "Riemann-1.0: An Embodied World Action Model for Physical AI",
-    "url": "https://arxiv.org/abs/2608.27033v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "We introduce Riemann-1.0, a fully causal autoregressive World Action Model for embodied intelligence. Riemann-1.0 jointly models multi-view visual observations, robot states, and embodiment-specific actions within a unified causal autoregressive sequence, representing robot acti…",
-    "tags": [],
-    "topics": [
-      "世界模型"
-    ],
-    "kinds": [],
-    "affiliations": []
-  },
-  {
-    "id": "5be5722faade9b65",
-    "title": "4DSynth: Controllable Procedural World Synthesis for Dynamic Embodied Simulation",
-    "url": "https://arxiv.org/abs/2608.26947v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Embodied agents need environments that are visually diverse, physically interactive, and changing over time. Procedural simulators can generate large interactive scene collections, and recent 4D generators produce compelling visual dynamics. Combining these properties in one env…",
-    "tags": [],
-    "topics": [
-      "仿真与Sim2Real"
-    ],
-    "kinds": [],
-    "affiliations": [
-      "Google DeepMind",
-      "Princeton",
-      "University of Oxford",
-      "南洋理工"
-    ]
-  },
-  {
-    "id": "a4005af62c9cdd96",
-    "title": "Contact-Aided Factor-Graph Localization for Underwater Sampling",
-    "url": "https://arxiv.org/abs/2608.26932v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Accurate state estimation for autonomous underwater vehicles performing close-range seafloor sampling remains challenging. In low-altitude operation, down-looking cameras over featureless planar seabeds produce scale ambiguity, lateral degeneracy, and inconsistent feature tracki…",
-    "tags": [],
-    "topics": [],
-    "kinds": [],
-    "affiliations": []
-  },
-  {
-    "id": "a474ab033c0a6a07",
-    "title": "Active Surface-Driven Reconfigurable Gripper: Robust Grasping and Sequential Manipulation of Thin Objects",
-    "url": "https://arxiv.org/abs/2608.26883v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Robotic grippers face substantial challenges in grasping and manipulating thin objects. Most existing grippers rely on highly precise approach and grasp motions, which limits robustness and reduces applicability. This paper explores thin-object grasping using books as a represen…",
-    "tags": [],
-    "topics": [
-      "灵巧手与操作"
-    ],
-    "kinds": [
-      "安全与可信"
-    ],
-    "affiliations": [
-      "浙江大学"
-    ]
-  },
-  {
-    "id": "db135dd0200620fb",
-    "title": "TemporalFlow-VLA: Learning Physically Grounded Execution History for Long-Horizon Robot Manipulation",
-    "url": "https://arxiv.org/abs/2608.26821v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Vision-language-action (VLA) models leverage pretrained vision-language representations for robot control, yet simply adding historical frames does not reliably capture recent physical change. This is especially problematic in multi-stage manipulation, where visually similar sta…",
-    "tags": [],
-    "topics": [
-      "VLA与基础模型",
-      "灵巧手与操作"
-    ],
-    "kinds": [],
-    "affiliations": [
-      "智元",
-      "浙江大学",
-      "香港科技大学"
-    ]
-  },
-  {
-    "id": "d2f7630ea07ae3f9",
-    "title": "Rapid On-Robot Learning for Dynamic Manipulation Skills: Robot Juggling",
-    "url": "https://arxiv.org/abs/2608.26800v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "We present an online learning framework that enables a bimanual robot to acquire diverse juggling patterns directly on physical hardware within minutes, even with a significant sim2real gap. One of the most important lessons from this work is that a model, even when far from rea…",
-    "tags": [],
-    "topics": [
-      "仿真与Sim2Real",
-      "灵巧手与操作"
-    ],
-    "kinds": [],
-    "affiliations": []
-  },
-  {
-    "id": "dec9e1a0d160fc74",
-    "title": "Decoupling Planning and Control for Instructable Agents",
-    "url": "https://arxiv.org/abs/2608.26788v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Recent work shows that pre-trained, instruction-tuned vision-language models (VLMs) perform well at mapping from instructions and observations to high-level plans, but struggle to realize such plans as reliable low-latency action sequences in unfamiliar environments. At the same…",
-    "tags": [],
-    "topics": [
-      "VLA与基础模型"
-    ],
-    "kinds": [],
-    "affiliations": [
-      "Google DeepMind",
-      "UC Berkeley"
-    ]
-  },
-  {
-    "id": "3cf904888a7a64d1",
-    "title": "MeshPriorDiT: Hierarchical Modeling for Action-Conditioned Cloth Dynamics",
-    "url": "https://arxiv.org/abs/2608.26766v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Action-conditioned cloth dynamics prediction requires both locally plausible deformation and long-range coordination. Existing approaches largely follow two paradigms. Mesh-based GNNs capture local physical responses through material connectivity. However, their finite message-p…",
-    "tags": [],
-    "topics": [],
-    "kinds": [],
-    "affiliations": []
-  },
-  {
-    "id": "b7eaad9a2389fa1d",
-    "title": "PredVLA: A Sub-Million-Parameter Predictive-Coding Policy for Robot Manipulation",
-    "url": "https://arxiv.org/abs/2608.26673v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Large pretrained vision-language-action models dominate modern robot-manipulation benchmarks, but it remains unclear how much model scale is necessary for strong language-conditioned control, or whether fundamentally different control architectures can remain competitive at much…",
-    "tags": [],
-    "topics": [
-      "VLA与基础模型",
-      "仿真与Sim2Real",
-      "灵巧手与操作"
-    ],
-    "kinds": [],
-    "affiliations": []
-  },
-  {
-    "id": "f962772ce2c26676",
-    "title": "FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation",
-    "url": "https://arxiv.org/abs/2608.26645v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Vision-Language-Action Models~(VLAs) have demonstrated significant promise in generalizing to complex, long-horizon robotic manipulation tasks. However, their performance remains brittle, as they are typically trained on trajectory-monotonic, failure-free demonstrations. This re…",
-    "tags": [],
-    "topics": [
-      "VLA与基础模型",
-      "灵巧手与操作",
-      "遥操作与数据采集"
-    ],
-    "kinds": [],
-    "affiliations": [
-      "腾讯",
-      "香港中文大学",
-      "香港大学"
-    ]
-  },
-  {
-    "id": "3e92f5b5691966ba",
-    "title": "SOLO: Stable Omni-terrain Long-Horizon Perceptive Humanoid Locomotion",
-    "url": "https://arxiv.org/abs/2608.26583v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Humans traverse complex terrain over long distances without losing balance, whereas perceptive humanoid policies become fragile as perception and control errors accumulate. We present SOLO, a unified framework addressing two compounding causes of this long-horizon fragility: den…",
-    "tags": [],
-    "topics": [
-      "人形机器人",
-      "感知与传感",
-      "移动与四足"
-    ],
-    "kinds": [],
-    "affiliations": [
-      "上海交通大学",
-      "中国科学技术大学",
-      "清华大学",
-      "香港中文大学",
-      "香港大学",
-      "香港科技大学"
-    ]
-  },
-  {
-    "id": "cafacd8291ac85e2",
-    "title": "TrapVLA: Trapping Vision-Language-Action Models in Configured Failure Modes",
-    "url": "https://arxiv.org/abs/2608.26578v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "This work introduces Configured Failure Trapping, a novel backdoor attack task against Vision-Language-Action (VLA) models, which aims to activate attacks through stealthy textual triggers and induce configured failure modes. Unlike prior backdoor attacks that treat any task fai…",
-    "tags": [],
-    "topics": [
-      "VLA与基础模型"
-    ],
-    "kinds": [],
-    "affiliations": []
-  },
-  {
-    "id": "7d05e9ffc88cde78",
-    "title": "Arrive and Survive: Scaling Safe Goal-Conditioned Policy Learning from One-Bit Failure Signals",
-    "url": "https://arxiv.org/abs/2608.26571v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Contrastive reinforcement learning (CRL) scales effectively in goal-conditioned tasks by casting policy learning into a self-supervised contrastive objective. However, in a failure-terminated Markov decision process, established CRL considers pre-failure future goals only when c…",
-    "tags": [],
-    "topics": [
-      "VLA与基础模型"
-    ],
-    "kinds": [],
-    "affiliations": []
-  },
-  {
-    "id": "3fc22f41026be9d8",
-    "title": "Memory Anchors for Continual Robot Learning",
-    "url": "https://arxiv.org/abs/2608.26545v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Robot policies deployed in the wild should have the capability to continually learn new tasks without forgetting existing behaviors. A common approach to combat such catastrophic forgetting is to train on new task data with a replay buffer of previously learned task data. Althou…",
-    "tags": [],
-    "topics": [],
-    "kinds": [],
-    "affiliations": [
-      "Stanford",
-      "Toyota Research"
-    ]
-  },
-  {
-    "id": "6db206ca5bb58367",
-    "title": "Closing the Loop on the Poppy Humanoid: Bipedal Locomotion with Linear-Quadratic Control and Learned Cost Functions",
-    "url": "https://arxiv.org/abs/2608.26505v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "The Poppy Humanoid is an open-source, low-cost robot suitable for research and education in artificial intelligence. However, we are unaware of any published methodology that achieves reliable, unassisted bipedal locomotion on the standard Poppy hardware. This paper contributes…",
-    "tags": [],
-    "topics": [
-      "人形机器人",
-      "移动与四足"
-    ],
-    "kinds": [],
-    "affiliations": []
-  },
-  {
-    "id": "393fef6bced906c2",
-    "title": "Coordinated Motion Planning for Multi-Arm Systems via Iterative LQ Games",
-    "url": "https://arxiv.org/abs/2608.27726v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Multi-agent motion planning for high-degree-of-freedom robotics manipulators in shared workspaces remains a fundamental yet challenging problem. Centralized planners often suffer from poor scalability, while decentralized approaches face robustness and safety concerns. Game-theo…",
-    "tags": [],
-    "topics": [],
-    "kinds": [
-      "安全与可信"
-    ],
-    "affiliations": []
-  },
-  {
-    "id": "1f8bfe31a4992f17",
-    "title": "PHR-VLA: Planning Horizon Reasoning for Vision-Language-Action Models",
-    "url": "https://arxiv.org/abs/2608.27609v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Vision-language-action models (VLAs) have shown strong promise for general-purpose robotic manipulation by mapping language instructions and vision observations directly to actions. However, most VLAs primarily condition action prediction on current observations and lack an expl…",
-    "tags": [],
-    "topics": [
-      "VLA与基础模型",
-      "灵巧手与操作"
-    ],
-    "kinds": [],
-    "affiliations": []
-  },
-  {
-    "id": "85c04f0e37e118b3",
-    "title": "Beyond Data Scaling: Representation-Centric Continued Pre-training for Vision-Language-Action Models",
-    "url": "https://arxiv.org/abs/2608.27550v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Scaling robot data is crucial for building generalist Vision-Language-Action (VLA) models, yet robot trajectories are harder to scale than web-scale image-text data because embodied collection is costly and sparsely covers the physical world. This makes representation quality a…",
-    "tags": [],
-    "topics": [
-      "VLA与基础模型"
-    ],
-    "kinds": [],
-    "affiliations": []
-  },
-  {
-    "id": "48ee454384153c4f",
-    "title": "Remote Human and Robot Interaction for Greenhouse Gardening Using Virtual Reality",
-    "url": "https://arxiv.org/abs/2608.27545v1",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "This study evaluates the effectiveness of remote human-robot interaction using virtual reality for leaf inspection and soil moisture assessment in a greenhouse environment. The robotic system comprised an unmanned ground vehicle and a robotic manipulator equipped with cameras, g…",
-    "tags": [],
-    "topics": [],
-    "kinds": [],
-    "affiliations": []
-  },
-  {
-    "id": "8b81be17ba584274",
-    "title": "GRAFT: Grounded and Efficient Online Reinforcement Adaptation for Fine-Grained Robot Manipulation",
-    "url": "https://arxiv.org/abs/2608.27079v2",
-    "source": "arXiv",
-    "date": "2026-08-27",
-    "summary": "Pretrained vision-language-action (VLA) policies provide strong priors for robot manipulation, yet adapting them online to fine-grained biomedical tasks remains challenging. Task success often hinges on subtle, view-dependent visual cues, while task-level rewards provide little…",
-    "tags": [],
-    "topics": [
-      "VLA与基础模型",
-      "灵巧手与操作"
-    ],
-    "kinds": [
-      "医疗应用"
-    ],
-    "affiliations": []
-  },
-  {
-    "id": "740a2542039e858a",
-    "title": "Hugging Face is selling a cute $399 open source duck robot, Microduck",
-    "url": "https://techcrunch.com/2026/08/27/hugging-face-is-selling-a-cute-399-open-source-duck-robot-microduck/",
-    "source": "TechCrunch Robotics",
-    "date": "2026-08-27",
-    "summary": "Clem Delangue, CEO of Hugging Face, said the Microduck is an “open-source robot you can teach new tricks with reinforcement learning.”",
-    "tags": [],
-    "topics": [],
-    "kinds": []
-  },
-  {
-    "id": "ba28ca2e9f4d80e4",
-    "title": "China's humanoid robots aren't smart enough to take your job – yet",
-    "url": "https://www.reuters.com/investigations/chinas-humanoid-robots-arent-smart-enough-take-your-job-yet-2026-08-27/",
-    "source": "Hacker News",
-    "date": "2026-08-27",
-    "summary": "",
-    "hn": {
-      "points": 3,
-      "comments": 3,
-      "discussion": "https://news.ycombinator.com/item?id=49470970"
-    },
-    "tags": [],
-    "topics": [
-      "人形机器人"
-    ],
-    "kinds": []
-  },
-  {
-    "id": "2cb69f63226e5a73",
-    "title": "Launch HN: Salem Robotics (YC S26) – Software for industrial inspection robots",
-    "url": "https://news.ycombinator.com/item?id=49466715",
-    "source": "Hacker News",
-    "date": "2026-08-27",
-    "summary": "",
-    "hn": {
-      "points": 49,
-      "comments": 31,
-      "discussion": "https://news.ycombinator.com/item?id=49466715"
-    },
-    "tags": [],
-    "topics": [],
     "kinds": []
   }
 ]
